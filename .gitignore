@@ -3,3 +3,10 @@ build/
 DerivedData/
 xcuserdata/
 *.xcuserstate
+
+# Media
+*.mp4
+*.mov
+*.mp3
+*.m4a
+*.wav
